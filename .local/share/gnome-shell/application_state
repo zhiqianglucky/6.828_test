@@ -1,0 +1,9 @@
+<?xml version="1.0"?>
+<application-state>
+  <context id="">
+    <application id="org.gnome.Nautilus.desktop" score="2" last-seen="1754359253"/>
+    <application id="org.gnome.Terminal.desktop" score="3009" last-seen="1754363746"/>
+    <application id="update-manager.desktop" score="0" last-seen="1754358934"/>
+    <application id="qemu.desktop" score="76" last-seen="1754317720"/>
+  </context>
+</application-state>
